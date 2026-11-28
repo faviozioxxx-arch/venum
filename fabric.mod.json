@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "venomdlc",
+  "version": "${version}",
+  "name": "VENOM DLC",
+  "description": "Independent visual and HUD client for Minecraft 1.21.11.",
+  "authors": ["VENOM DLC"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.venom.client.VenomClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
