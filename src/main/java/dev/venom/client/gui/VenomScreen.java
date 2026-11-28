@@ -57,7 +57,7 @@ public final class VenomScreen extends Screen {
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        renderBackground(context, mouseX, mouseY, delta);
+        context.fill(0, 0, width, height, 0x99000000);
         int left = width / 2 - 190;
         int top = height / 2 - 135;
         context.fill(left, top, left + 380, top + 275, 0xF0101213);
